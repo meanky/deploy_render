@@ -2,8 +2,8 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-COPY requirements-onnx.txt .
-RUN pip install --no-cache-dir -r requirements-onnx.txt
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app_onnx.py classes.json model.onnx ./
 COPY templates ./templates
